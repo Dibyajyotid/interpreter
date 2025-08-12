@@ -1,0 +1,18 @@
+# Interpreter (WIP)
+
+This project is a work in progress, inspired by the book **"Writing An Interpreter In Go"** by Thorsten Ball.
+
+## Goals
+
+- Build a simple interpreter in Go, following the book as a guide.
+- Extend the original implementation with extra features, including:
+  - Support for `FLOAT`, `HEX`, and `OCTAL` tokens.
+
+## Status
+
+- Core lexer and parser are under active development.
+- Additional token types and features are being implemented.
+
+---
+
+**Note:** This project is for learning and experimentation. Contributions and
